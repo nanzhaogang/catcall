@@ -1,0 +1,19 @@
+[Unit]
+Description=CatCall - gentle sound companion for indoor cats
+Documentation=file://__APP_DIR__/README.md
+After=network-online.target sound.target bluetooth.target
+Wants=network-online.target bluetooth.target
+
+[Service]
+Type=simple
+WorkingDirectory=__APP_DIR__
+EnvironmentFile=/etc/catcall.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=__APP_DIR__/.venv/bin/python __APP_DIR__/app.py
+Restart=always
+RestartSec=3
+TimeoutStopSec=20
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

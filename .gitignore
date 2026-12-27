@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# CatCall runtime state — never commit passwords, session secrets or pet recordings
+data/
+secret
+sounds/
+*.log
+*.wav
+*.mp3
+*.ogg
+
+# Local configuration and OS noise
+.env
+.DS_Store
+Thumbs.db
+dist/
+release/

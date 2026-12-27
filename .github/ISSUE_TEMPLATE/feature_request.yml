@@ -1,0 +1,35 @@
+name: Feature idea
+description: Suggest an improvement for CatCall
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: Describe your cat, home setup and the outcome you want. Use cases are more useful than a single implementation idea.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: A possible solution
+      description: Optional — how would you like CatCall to behave?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to work on this?
+      options:
+        - "Yes, I can help implement or test"
+        - "Maybe, with guidance"
+        - "No, just suggesting"
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Gentle by design
+      options:
+        - label: This idea respects CatCall's gentle-by-default principle (no sudden loud sounds, no telemetry, no personal data).

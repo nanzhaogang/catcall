@@ -1,0 +1,55 @@
+name: Bug report
+description: Something is broken or behaves unexpectedly
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please **remove private data** from logs and screenshots:
+        passwords, domains, IP addresses, Bluetooth MACs, usernames and pet recordings.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CatCall version / commit
+      placeholder: e.g. v1.0.0 or a commit hash
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Distro, architecture, Python version, audio stack (PulseAudio/PipeWire), speaker type (no MAC needed).
+      placeholder: Debian 12, aarch64, Python 3.10, PulseAudio + A2DP speaker
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (redacted)
+      description: Output from `journalctl -u catcall -n 80 --no-pager` and/or `data/play.log`. Remove secrets and identifiers.
+      render: text
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed passwords, domains, IPs, MACs and personal recordings from this report.
+          required: true

@@ -1,0 +1,6 @@
+# Optional HTTPS reverse proxy. Replace the example hostname and point its DNS
+# at this server first. Caddy obtains and renews a public certificate for you.
+cat.example.com {
+	reverse_proxy 127.0.0.1:8077
+	encode zstd gzip
+}
