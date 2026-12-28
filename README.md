@@ -2,7 +2,7 @@
 
 <img src="docs/assets/hero.svg" alt="CatCall — gentle sounds for indoor cats" width="100%">
 
-### 一只不会忘记陪伴的小猫音箱
+### 一个控制蓝牙音箱的开源陪伴项目
 
 **CatCall** 是一个可以完全自托管的「猫咪声音陪伴」服务。  
 在设定的时段里，让它用家里的蓝牙音箱随机播放一段温柔的声音；想听时随时手动播放，想安静时一键停止。
@@ -23,9 +23,19 @@
 
 ---
 
-<img src="docs/assets/ui-preview.png" alt="CatCall 响应式控制台预览：自动模式、停止播放、声音描述列表" width="78%">
+<div align="center">
+<video src="https://raw.githubusercontent.com/nanzhaogang/catcall/main/docs/assets/catcall-promo-16x9.mp4" poster="https://raw.githubusercontent.com/nanzhaogang/catcall/main/docs/assets/promo-poster.jpg" controls muted playsinline width="100%"></video>
+<br>
+<sub>CatCall 60 秒宣传片 · 1080p · 16:9 · 如果视频未自动播放，可 <a href="docs/assets/catcall-promo-16x9.mp4">点此打开 MP4</a></sub>
+</div>
 
-<div align="center"><sub>真实的手机优先界面（使用演示数据渲染，不含真实部署信息）：自动模式、下次播放、即时音量、带描述的声音库与随时可用的停止按钮。</sub></div>
+---
+
+<div align="center">
+<img src="docs/assets/ui-preview.png" alt="CatCall 手机优先控制台功能示意：自动模式、立即播放、一键停止、客厅音箱与声音库" width="88%">
+<br>
+<sub>控制台功能示意插画（与宣传片同风格）：自动模式、下次播放、即时音量、带描述的声音库与一键停止。</sub>
+</div>
 
 ## ✨ 为什么是 CatCall
 
