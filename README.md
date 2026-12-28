@@ -24,7 +24,10 @@
 ---
 
 <div align="center">
-<video src="https://raw.githubusercontent.com/nanzhaogang/catcall/main/docs/assets/catcall-promo-16x9.mp4" poster="https://raw.githubusercontent.com/nanzhaogang/catcall/main/docs/assets/promo-poster.jpg" controls muted playsinline width="100%"></video>
+<video poster="https://cdn.jsdelivr.net/gh/nanzhaogang/catcall@main/docs/assets/promo-poster.jpg" controls muted playsinline width="100%">
+  <source src="https://cdn.jsdelivr.net/gh/nanzhaogang/catcall@main/docs/assets/catcall-promo-16x9.mp4" type="video/mp4">
+  <source src="docs/assets/catcall-promo-16x9.mp4" type="video/mp4">
+</video>
 <br>
 <sub>CatCall 60 秒宣传片 · 1080p · 16:9 · 如果视频未自动播放，可 <a href="docs/assets/catcall-promo-16x9.mp4">点此打开 MP4</a></sub>
 </div>
